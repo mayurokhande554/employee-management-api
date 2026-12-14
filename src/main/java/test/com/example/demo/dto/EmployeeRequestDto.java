@@ -10,7 +10,6 @@ import jakarta.validation.constraints.NotNull;
 public class EmployeeRequestDto {
 	
 	@NotBlank(message="Employee Name is Required")
-	@Email(message = "Please Enter a valid mail")
 	private String empName;
 	
 	 @NotBlank(message = "Email is required")
